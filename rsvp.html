@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSVP</title>
+  <link rel="stylesheet" href="https://cloudflare.com"/>
+  <link rel="stylesheet" href="/styles/rsvp.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1 class="animate__animated animate__fadeInDown">See You There!</h1>
+
+    <!-- Inline SVG Checkmark Badge -->
+    <svg class="wiggle-star" viewBox="0 0 100 100" width="80" height="80">
+      <circle cx="50" cy="50" r="42" fill="#06d6a0" />
+      <polyline points="30,52 45,67 72,36" fill="none" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+
+    <form class="rsvp-form" action="index.html">
+      <input type="text" placeholder="Your Name" required>
+      <select required>
+        <option value="" disabled selected>Will you attend?</option>
+        <option value="yes">Yes, I'll be there!</option>
+        <option value="no">Sorry, can't make it</option>
+      </select>
+      <button type="submit" class="rsvp-btn">Send RSVP</button>
+    </form>
+
+    <a href="index.html" class="back-link">← Back to Invitation</a>
+  </div>
+
+</body>
+</html>
